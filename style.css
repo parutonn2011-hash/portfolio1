@@ -2588,3 +2588,67 @@ textarea {
         letter-spacing: -0.02em;
     }
 }
+
+/* Cafe Olive：Web作品とは異なる、ボタニカルなプロジェクト誘導ボタン */
+.cafe-project-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    width: fit-content;
+    margin-top: 20px;
+    padding: 10px 13px 10px 17px;
+    border: 1px solid #789080;
+    border-radius: 3px;
+    background: #f5f3eb;
+    color: #244a39;
+    text-decoration: none;
+    transition: background .25s ease, color .25s ease, border-color .25s ease;
+}
+.cafe-project-button-label {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: .14em;
+}
+.cafe-project-button-ja {
+    padding-left: 11px;
+    border-left: 1px solid #c7cec4;
+    font-size: 10px;
+    letter-spacing: .06em;
+}
+.cafe-project-button-arrow {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 25px;
+    height: 25px;
+    margin-left: 3px;
+    border-radius: 50%;
+    background: #244a39;
+    color: #fffdf8;
+    font-size: 14px;
+    transition: transform .25s ease, background .25s ease;
+}
+.cafe-project-button:hover,
+.cafe-project-button:focus-visible {
+    border-color: #244a39;
+    background: #244a39;
+    color: #fffdf8;
+}
+.cafe-project-button:hover .cafe-project-button-ja,
+.cafe-project-button:focus-visible .cafe-project-button-ja {
+    border-left-color: rgba(255,255,255,.35);
+}
+.cafe-project-button:hover .cafe-project-button-arrow,
+.cafe-project-button:focus-visible .cafe-project-button-arrow {
+    transform: translate(2px, -2px);
+    background: #a9bba8;
+    color: #244a39;
+}
+.cafe-project-button:focus-visible {
+    outline: 2px solid #d92778;
+    outline-offset: 3px;
+}
+@media (max-width: 600px) {
+    .cafe-project-button { margin-top: 16px; gap: 9px; padding: 9px 10px 9px 13px; }
+}
