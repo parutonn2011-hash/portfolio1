@@ -1968,3 +1968,616 @@ textarea {
         padding: 24px 20px;
     }
 }
+
+/* =========================
+   SEMINAR CASE STUDY / ROUGH DRAFT
+========================= */
+.seminar-tools-block,
+.office-support-block {
+    margin-top: 52px;
+    padding: 34px;
+    background: rgba(255, 253, 248, 0.78);
+    border: 1px solid var(--line);
+}
+.seminar-tools-heading,
+.office-support-intro { max-width: 680px; margin-bottom: 25px; }
+.seminar-kicker { display: inline-block; margin-bottom: 9px; color: #438bc5; font-size: 9px; font-weight: 700; letter-spacing: .16em; }
+.seminar-tools-heading h3,
+.office-support-intro h3 { margin: 0; color: var(--charcoal); font-size: 22px; font-weight: 600; }
+.seminar-tools-heading p,
+.office-support-intro p { margin: 9px 0 0; color: var(--gray); font-size: 12px; line-height: 1.9; }
+.seminar-promo-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; align-items: start; }
+.promo-preview { min-width: 0; }
+.promo-label { display: block; margin-bottom: 9px; color: #6c7885; font-size: 9px; font-weight: 700; letter-spacing: .14em; }
+.promo-art { position: relative; display: flex; flex-direction: column; justify-content: center; overflow: hidden; padding: 25px; color: #fff; background: linear-gradient(135deg,#153b63,#438bc5); }
+.promo-square .promo-art { aspect-ratio: 1 / 1; }
+.promo-story .promo-art { width: min(100%, 260px); aspect-ratio: 9 / 16; margin-inline: auto; padding: 22px; }
+.promo-banner { grid-column: 1 / -1; }
+.promo-banner .promo-art { min-height: 150px; flex-direction: row; align-items: center; justify-content: space-between; }
+.promo-mini { display: block; margin-bottom: 12px; color: #c8e4ff; font-size: 8px; font-weight: 700; letter-spacing: .16em; }
+.promo-art strong { display: block; font-size: clamp(18px,2.6vw,27px); line-height: 1.55; letter-spacing: .02em; }
+.promo-pill { display: inline-block; align-self: flex-start; margin-top: 18px; padding: 7px 13px; border-radius: 30px; background: #fff; color: #153b63; font-size: 10px; font-weight: 700; }
+.promo-date { display: block; margin-top: 14px; color: #dceafa; font-size: 9px; letter-spacing: .08em; }
+.promo-story-panel { display: block; margin-top: 24px; padding: 15px 12px; background: rgba(255,255,255,.13); font-size: 12px; line-height: 1.8; }
+.promo-story-panel b { font-size: 16px; }
+.promo-banner-mark { display: grid; place-items: center; flex: 0 0 94px; width: 94px; aspect-ratio: 1; border: 1px solid rgba(255,255,255,.6); border-radius: 50%; color: #fff; font-size: 16px; font-weight: 700; line-height: 1.25; text-align: center; }
+.promo-preview > p { margin: 9px 0 0; color: var(--gray); font-size: 11px; }
+.seminar-draft-note { margin: 18px 0 0; color: #7d858d; font-size: 10px; line-height: 1.8; }
+.office-support-block { margin-top: 28px; }
+.office-sample-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 16px; }
+.office-sample-card { min-width: 0; padding: 14px; background: #fff; border: 1px solid #e2e8ef; }
+.office-sample-card h4 { margin: 13px 0 5px; color: var(--charcoal); font-size: 14px; }
+.office-sample-card > p { margin: 0; color: var(--gray); font-size: 10px; line-height: 1.8; }
+.sheet-window,.survey-window,.report-window { min-height: 178px; padding: 12px; background: #f5f8fb; border: 1px solid #dce5ee; color: #344b60; }
+.sheet-top { display: flex; justify-content: space-between; gap: 5px; margin-bottom: 12px; color: #153b63; font-size: 9px; font-weight: 700; }
+.sheet-top span:last-child { color: #438bc5; }
+.sheet-row { display: grid; grid-template-columns: .45fr 1fr .8fr; gap: 5px; padding: 7px 4px; border-top: 1px solid #dce5ee; font-size: 8px; }
+.sheet-row em { color: #438bc5; font-size: 8px; font-style: normal; }
+.sheet-head { background: #e3eef8; color: #153b63; }
+.survey-total { display: flex; align-items: baseline; gap: 8px; margin: 3px 0 12px; }
+.survey-total strong { color: #153b63; font-size: 32px; }
+.survey-total span { color: #66798a; font-size: 9px; }
+.survey-bars > div { display: grid; grid-template-columns: 35px 1fr 28px; align-items: center; gap: 7px; margin: 9px 0; font-size: 8px; }
+.survey-bars i { display: block; height: 8px; overflow: hidden; border-radius: 10px; background: #dce5ee; }
+.survey-bars i b { display: block; height: 100%; background: #438bc5; }
+.survey-bars small { color: #526a7f; font-size: 8px; }
+.report-window { position: relative; overflow: hidden; padding: 13px; background: #fff; }
+.report-top { display: flex; justify-content: space-between; padding-bottom: 8px; border-bottom: 2px solid #438bc5; color: #438bc5; font-size: 8px; font-weight: 700; letter-spacing: .12em; }
+.report-window > strong { display: block; margin-top: 13px; color: #153b63; font-size: 18px; line-height: 1.4; }
+.report-chart { position: absolute; right: 14px; bottom: 30px; display: flex; align-items: end; gap: 5px; height: 70px; }
+.report-chart i { display: block; width: 12px; background: #438bc5; border-radius: 3px 3px 0 0; }
+.report-chart i:nth-child(1) { height: 35%; }.report-chart i:nth-child(2) { height: 62%; }.report-chart i:nth-child(3) { height: 48%; }.report-chart i:nth-child(4) { height: 80%; }.report-chart i:nth-child(5) { height: 68%; }.report-chart i:nth-child(6) { height: 100%; }
+.report-caption { position: absolute; left: 13px; bottom: 12px; color: #7d8d9c; font-size: 7px; letter-spacing: .1em; }
+@media (max-width: 700px) {
+    .seminar-tools-block,.office-support-block { margin-top: 34px; padding: 20px 16px; }
+    .seminar-promo-grid { grid-template-columns: 1fr 1fr; gap: 13px; }
+    .promo-story .promo-art { width: 100%; }
+    .promo-art { padding: 16px; }
+    .promo-art strong { font-size: 16px; }
+    .promo-banner .promo-art { min-height: 125px; padding: 18px; }
+    .promo-banner-mark { flex-basis: 65px; width: 65px; font-size: 12px; }
+    .office-sample-grid { grid-template-columns: 1fr; }
+    .sheet-window,.survey-window,.report-window { min-height: 160px; }
+}
+
+
+/* =====================================================
+   MIRAI SEMINAR UPDATE — warm ivory / muted blue / terracotta
+===================================================== */
+.seminar-project-card { background: var(--white); }
+.seminar-mockup-stage {
+    display: grid; grid-template-columns: minmax(260px, .92fr) minmax(0, 1.08fr);
+    gap: clamp(18px, 3vw, 38px); align-items: center; padding: clamp(18px, 3vw, 38px);
+    background: #f1eee7; overflow: hidden;
+}
+.seminar-mockup-poster {
+    position: relative; width: min(100%, 390px); justify-self: center; aspect-ratio: 210 / 297;
+    display: flex; flex-direction: column; overflow: hidden; padding: 7.5%;
+    color: #303b43; background: #fbf8f0; box-shadow: 0 15px 34px rgba(48,45,39,.17);
+}
+.poster-brand { display:flex; align-items:center; justify-content:space-between; color:#315d7a; font-family:Georgia,serif; font-size:clamp(17px,2vw,25px); font-weight:bold; letter-spacing:.08em; }
+.poster-brand span { color:#8d8a80; font:700 7px/1.2 'Noto Sans JP',sans-serif; letter-spacing:.14em; }
+.poster-rule { height:1px; margin:3.5% 0 5%; background:#d9d2c5; }
+.poster-eyebrow { margin:0 0 3%; color:#bd8062; font-size:clamp(7px,.8vw,10px); font-weight:700; letter-spacing:.16em; }
+.seminar-mockup-poster h3 { margin:0; color:#303b43; font-size:clamp(21px,3vw,37px); font-weight:800; line-height:1.35; letter-spacing:.01em; }
+.seminar-mockup-poster h3 em { color:#315d7a; font-style:normal; }
+.poster-lead { margin:3% 0 0; color:#6d706c; font-size:clamp(8px,.95vw,11px); letter-spacing:.06em; }
+.poster-illustration { position:relative; flex:1; min-height:90px; margin:4% 0; background:linear-gradient(135deg,#e9e2d4,#f3eee5); overflow:hidden; }
+.poster-device { position:absolute; left:23%; top:17%; width:53%; height:65%; border:5px solid #315d7a; border-bottom-width:10px; border-radius:7px; background:#fffdf8; transform:rotate(-4deg); box-shadow:7px 8px 0 rgba(49,93,122,.12); }
+.poster-device:before { content:''; position:absolute; left:12%; right:12%; top:18%; height:7px; background:#d9e1df; box-shadow:0 14px 0 #e9e2d4,0 28px 0 #e9e2d4; }
+.poster-device span { position:absolute; left:12%; bottom:13%; width:38%; height:20%; background:#d18f70; border-radius:3px; }
+.poster-device i { position:absolute; right:12%; bottom:13%; width:30%; height:32%; background:#d5e0df; border-radius:3px; }
+.poster-device b { position:absolute; left:45%; bottom:-15px; width:10%; height:10px; background:#315d7a; }
+.poster-note { position:absolute; display:grid; place-items:center; border-radius:50%; color:#fff; font-size:9px; font-weight:700; box-shadow:0 4px 10px #bdb4a6; }
+.note-one { right:10%; top:15%; width:36px; height:36px; background:#c9896b; }
+.note-two { left:10%; bottom:13%; width:27px; height:27px; background:#7e9ca6; font-size:17px; }
+.poster-chart { position:absolute; right:10%; bottom:12%; display:flex; align-items:end; gap:3px; height:32px; }
+.poster-chart i { width:6px; background:#7897a0; border-radius:2px 2px 0 0; }
+.poster-chart i:nth-child(1){height:45%}.poster-chart i:nth-child(2){height:72%}.poster-chart i:nth-child(3){height:58%}.poster-chart i:nth-child(4){height:100%;background:#c9896b}
+.poster-details { display:grid; grid-template-columns:1.3fr .8fr .8fr; gap:5px; padding:8px 0; border-top:1px solid #d8d0c3; border-bottom:1px solid #d8d0c3; }
+.poster-details div { display:flex; flex-direction:column; gap:3px; }
+.poster-details small { color:#9a8d7e; font-size:6px; font-weight:700; letter-spacing:.13em; }
+.poster-details strong { color:#315d7a; font-size:clamp(9px,1vw,13px); white-space:nowrap; }
+.poster-details strong span { display:inline-grid; place-items:center; width:15px; height:15px; border-radius:50%; background:#c9896b; color:white; font-size:8px; }
+.poster-bottom { display:flex; justify-content:space-between; gap:5px; margin-top:7px; color:#646a68; font-size:clamp(6px,.7vw,8px); }
+.poster-bottom b { color:#bd8062; }
+.poster-placeholder { margin:6px 0 0; color:#a59b8d; font-size:6px; text-align:right; }
+.seminar-mockup-side { display:flex; flex-direction:column; gap:10px; min-width:0; }
+.mockup-caption { color:#777b78; font-size:9px; font-weight:700; letter-spacing:.16em; }
+.seminar-web-banner { display:flex; justify-content:space-between; align-items:center; gap:12px; min-height:130px; padding:clamp(14px,2vw,24px); background:#fbf8f0; border-left:5px solid #c9896b; box-shadow:0 8px 18px rgba(48,45,39,.08); }
+.seminar-web-banner div { min-width:0; }
+.seminar-web-banner span { display:block; margin-bottom:8px; color:#bd8062; font-size:7px; font-weight:700; letter-spacing:.13em; }
+.seminar-web-banner strong { display:block; color:#315d7a; font-size:clamp(13px,1.8vw,21px); line-height:1.5; }
+.seminar-web-banner small { display:block; margin-top:8px; color:#6d706c; font-size:8px; }
+.seminar-web-banner > b { flex:0 0 auto; padding:10px 12px; background:#315d7a; color:#fff; font-size:9px; font-weight:600; }
+.seminar-web-banner > b i { font-style:normal; color:#e6b294; }
+.seminar-instagram { width:min(100%,280px); padding:17px; background:#fbf8f0; border:1px solid #e3ddd1; box-shadow:0 8px 18px rgba(48,45,39,.08); }
+.insta-top { display:flex; justify-content:space-between; align-items:center; color:#315d7a; font-size:11px; letter-spacing:.1em; }
+.insta-top span { color:#9b9184; font-size:7px; font-weight:700; }
+.seminar-instagram > p { margin:17px 0 5px; color:#bd8062; font-size:10px; line-height:1.6; }
+.seminar-instagram > strong { display:block; color:#303b43; font-size:clamp(15px,1.8vw,21px); line-height:1.35; }
+.seminar-instagram > strong em { color:#315d7a; font-style:normal; }
+.insta-date { margin-top:13px; padding-top:9px; border-top:1px solid #d8d0c3; color:#315d7a; font-size:13px; font-weight:800; }
+.insta-date b { display:inline-grid; place-items:center; width:18px; height:18px; margin-left:3px; border-radius:50%; background:#c9896b; color:#fff; font-size:9px; }
+.insta-foot { margin-top:7px; color:#777b78; font-size:8px; }
+.mockup-side-note { margin:0; color:#85847d; font-size:9px; line-height:1.7; }
+.seminar-project-info { padding:25px 28px 28px; }
+.seminar-project-info h3 { max-width:800px; }
+.seminar-project-info .work-number { align-self:flex-end; }
+
+.office-showcase-grid { display:grid; grid-template-columns:minmax(230px,.78fr) minmax(0,1.55fr); gap:24px; align-items:stretch; }
+.office-capability-card,.office-project-card { min-width:0; background:var(--white); border:1px solid var(--line); }
+.office-capability-image { height:190px; overflow:hidden; background:var(--ivory); }
+.office-capability-image img { width:100%; height:100%; display:block; object-fit:cover; }
+.office-capability-info { padding:22px; }
+.office-capability-info h3,.office-project-heading h3 { margin:0; color:var(--charcoal); font-size:clamp(18px,2vw,23px); font-weight:600; line-height:1.5; }
+.office-capability-info > p:not(.work-category) { margin:10px 0 12px; color:var(--gray); font-size:11px; line-height:1.9; }
+.office-capability-info ul { margin:0; padding:0; list-style:none; }
+.office-capability-info li { position:relative; padding:7px 0 7px 15px; border-top:1px solid rgba(36,36,36,.09); color:#5d5a56; font-size:11px; line-height:1.6; }
+.office-capability-info li:before { content:'・'; position:absolute; left:0; color:#c9896b; }
+.office-project-card { padding:24px; }
+.office-project-heading { display:flex; justify-content:space-between; align-items:center; gap:12px; }
+.office-project-tag { flex:0 0 auto; padding:5px 9px; border:1px solid #c9896b; color:#b4775a; font-size:8px; font-weight:700; letter-spacing:.12em; }
+.office-project-description { margin:9px 0 18px; color:var(--gray); font-size:11px; line-height:1.9; }
+.office-sample-grid { grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; }
+.office-sample-card { padding:10px; background:#faf8f3; border-color:#e8e1d6; }
+.sheet-window,.survey-window,.report-window { min-height:160px; padding:10px; background:#f6f4ee; border-color:#e2dbcf; color:#4b5557; }
+.sheet-top { color:#315d7a; font-size:8px; }
+.sheet-top span:last-child { color:#bd8062; }
+.sheet-row { border-color:#e2dbcf; font-size:7px; }
+.sheet-head { background:#e9e2d6; color:#315d7a; }
+.sheet-row em { color:#b4775a; }
+.survey-total strong { color:#315d7a; }
+.survey-total span,.survey-bars small { color:#777b78; }
+.survey-bars i { background:#e5ddd1; }
+.survey-bars i b { background:#7897a0; }
+.report-top { border-color:#c9896b; color:#315d7a; }
+.report-window > strong { color:#315d7a; }
+.report-chart i { background:#7897a0; }
+.office-sample-card h4 { font-size:12px; }
+.office-sample-card > p { font-size:9px; }
+.seminar-draft-note { color:#8b8175; }
+@media (max-width: 850px) {
+  .office-showcase-grid { grid-template-columns:1fr; }
+  .office-capability-card { display:grid; grid-template-columns:minmax(180px,.75fr) minmax(0,1.25fr); }
+  .office-capability-image { height:100%; min-height:260px; }
+}
+@media (max-width: 650px) {
+  .seminar-mockup-stage { grid-template-columns:1fr; padding:16px; }
+  .seminar-mockup-poster { width:min(78%,340px); }
+  .seminar-mockup-side { display:grid; grid-template-columns:1fr 1fr; align-items:start; gap:9px; }
+  .mockup-caption { grid-column:1 / -1; }
+  .seminar-web-banner { grid-column:1 / -1; min-height:105px; }
+  .instagram-caption { grid-column:1 / -1; }
+  .seminar-instagram { width:100%; }
+  .mockup-side-note { grid-column:1 / -1; }
+  .seminar-project-info { padding:20px 18px; }
+  .office-capability-card { display:block; }
+  .office-capability-image { height:190px; min-height:0; }
+  .office-project-card { padding:18px 14px; }
+  .office-sample-grid { grid-template-columns:1fr; }
+  .sheet-window,.survey-window,.report-window { min-height:150px; }
+}
+
+.graphic-grid > .graphic-card{min-width:0}
+
+
+/* MIRAI告知ツール：印刷物・PC・スマートフォンの使用シーンを表現 */
+.poster-mockup-scene {
+    position:relative; display:flex; flex-direction:column; align-items:center; justify-content:center;
+    min-width:0; padding:18px 12px 28px;
+    background:radial-gradient(ellipse at 50% 48%, #fffdf8 0%, #e8e1d5 72%, #e1d9cc 100%);
+}
+.poster-mockup-frame {
+    width:min(91%, 365px); padding:10px; background:#fff;
+    box-shadow:0 22px 38px rgba(48,43,35,.24), 0 3px 8px rgba(48,43,35,.12);
+    transform:rotate(-2.2deg); transition:transform .35s ease;
+}
+.seminar-project-card:hover .poster-mockup-frame { transform:rotate(0) translateY(-3px); }
+.seminar-mockup-poster { width:100%; box-shadow:none; }
+.poster-scene-caption { position:absolute; bottom:10px; color:#8b8276; font-size:8px; font-weight:700; letter-spacing:.2em; }
+.seminar-mockup-side { align-items:center; gap:8px; }
+.desktop-monitor-mockup { width:100%; max-width:440px; display:flex; flex-direction:column; align-items:center; }
+.monitor-bezel { width:100%; padding:9px 9px 12px; border:5px solid #34383a; border-bottom-width:8px; border-radius:9px 9px 5px 5px; background:#34383a; box-shadow:0 13px 20px rgba(43,42,38,.2); }
+.monitor-bezel .seminar-web-banner { min-height:128px; box-shadow:none; }
+.monitor-neck { width:18%; height:17px; background:linear-gradient(90deg,#b7b8b5,#e0e0dc 48%,#aeb0ad); }
+.monitor-foot { width:34%; height:8px; border-radius:8px 8px 2px 2px; background:linear-gradient(#d8d8d3,#a9aaa6); box-shadow:0 5px 9px rgba(43,42,38,.12); }
+.phone-mockup { position:relative; width:min(100%, 215px); padding:19px 8px 12px; border:5px solid #303436; border-radius:27px; background:#303436; box-shadow:0 13px 22px rgba(43,42,38,.2); }
+.phone-speaker { position:absolute; top:7px; left:50%; width:35px; height:4px; border-radius:4px; background:#777d7d; transform:translateX(-50%); }
+.phone-mockup .seminar-instagram { width:100%; padding:14px; border:0; box-shadow:none; }
+.instagram-caption { align-self:center; margin-top:2px; }
+.mockup-side-note { text-align:center; }
+@media (max-width: 700px) {
+    .seminar-mockup-stage { grid-template-columns:minmax(0,1fr); gap:25px; }
+    .poster-mockup-scene { min-height:420px; }
+    .poster-mockup-frame { width:min(76%, 330px); }
+    .seminar-mockup-side { display:grid; grid-template-columns:1fr 1fr; align-items:start; column-gap:12px; }
+    .seminar-mockup-side > .mockup-caption:first-child { grid-column:1 / -1; }
+    .desktop-monitor-mockup { grid-column:1 / -1; }
+    .instagram-caption { grid-column:1 / -1; }
+    .phone-mockup { grid-column:1 / -1; justify-self:center; width:min(70%,215px); }
+    .mockup-side-note { grid-column:1 / -1; }
+}
+
+
+/* FINAL ALIGNMENT: graphic work numbers and office-work balance */
+.seminar-project-info .work-number {
+    align-self: flex-start;
+    margin-top: 0;
+}
+
+/* Align the Office Work image and copy horizontally so both columns
+   begin at the same height, like the neighboring work cards. */
+.office-showcase-grid {
+    grid-template-columns: minmax(0, .95fr) minmax(0, 1.55fr);
+    align-items: stretch;
+}
+.office-capability-card {
+    display: grid;
+    grid-template-columns: minmax(112px, .72fr) minmax(0, 1.28fr);
+    align-items: stretch;
+}
+.office-capability-image {
+    height: 100%;
+    min-height: 100%;
+}
+.office-capability-image img {
+    height: 100%;
+    object-fit: cover;
+}
+.office-capability-info {
+    min-width: 0;
+    padding: 22px 18px;
+}
+.office-project-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+@media (max-width: 850px) {
+    .office-showcase-grid { grid-template-columns: 1fr; }
+    .office-capability-card {
+        grid-template-columns: minmax(180px, .72fr) minmax(0, 1.28fr);
+    }
+    .office-capability-image { height: 100%; min-height: 250px; }
+}
+@media (max-width: 650px) {
+    .office-capability-card { display: block; }
+    .office-capability-image { height: 190px; min-height: 0; }
+    .office-capability-info { padding: 20px 18px; }
+}
+
+
+
+/* =========================
+   OFFICE WORK : balanced two-card layout
+   Keep the full image visible and align both cards from the top.
+========================= */
+.office-showcase-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.48fr);
+    gap: 24px;
+    align-items: stretch;
+}
+
+.office-capability-card,
+.office-project-card {
+    min-width: 0;
+    height: 100%;
+    box-sizing: border-box;
+    background: var(--white);
+    border: 1px solid var(--line);
+}
+
+.office-capability-card {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+/* Move the service copy to the top, matching the project card heading. */
+.office-capability-info {
+    order: 1;
+    min-width: 0;
+    padding: 25px 25px 18px;
+}
+
+.office-capability-image {
+    order: 2;
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 3 / 2;
+    overflow: hidden;
+    background: var(--ivory);
+}
+
+.office-capability-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    object-fit: contain;
+    object-position: center;
+}
+
+/* Keep the right-hand sample area visually balanced with the left card. */
+.office-project-card {
+    display: flex;
+    flex-direction: column;
+    padding: 25px;
+}
+
+.office-project-description {
+    margin: 14px 0 22px;
+}
+
+.office-sample-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+    align-items: start;
+}
+
+.office-sample-card {
+    min-width: 0;
+}
+
+@media (max-width: 900px) {
+    .office-showcase-grid {
+        grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+        gap: 18px;
+    }
+
+    .office-capability-info,
+    .office-project-card {
+        padding: 20px;
+    }
+
+    .office-sample-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .office-showcase-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .office-capability-card,
+    .office-project-card {
+        height: auto;
+    }
+
+    .office-capability-info {
+        order: 1;
+        padding: 22px 20px 18px;
+    }
+
+    .office-capability-image {
+        order: 2;
+        aspect-ratio: 3 / 2;
+        height: auto;
+        min-height: 0;
+    }
+
+    .office-capability-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+
+    .office-project-card {
+        padding: 22px 20px;
+    }
+
+    .office-sample-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+}
+
+
+/* =========================
+   CROSS CATEGORY : bridge Graphic Design and Office Work
+========================= */
+.cross-category-block {
+    margin: 58px 0 66px;
+    padding: 0;
+}
+.cross-category-inner {
+    position: relative;
+    overflow: hidden;
+    padding: clamp(28px, 4vw, 46px);
+    border: 1px solid rgba(91, 78, 116, .12);
+    border-radius: 18px;
+    background: linear-gradient(135deg, #eeeaf4 0%, #e7e3ef 52%, #f1edf5 100%);
+    text-align: center;
+}
+.cross-category-label {
+    margin: 0 0 13px;
+    color: #756987;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: .19em;
+}
+.cross-category-inner h3 {
+    margin: 0;
+    color: #393246;
+    font-size: clamp(20px, 2.6vw, 28px);
+    font-weight: 600;
+    line-height: 1.55;
+}
+.cross-category-description {
+    max-width: 720px;
+    margin: 14px auto 24px;
+    color: #5e5669;
+    font-size: 13px;
+    line-height: 2;
+}
+.cross-category-flow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    max-width: 560px;
+    margin: 0 auto;
+}
+.cross-category-item {
+    display: flex;
+    flex: 1 1 0;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    min-width: 0;
+    padding: 16px 12px 14px;
+    border: 1px solid rgba(91, 78, 116, .08);
+    border-radius: 12px;
+    background: rgba(255,255,255,.78);
+}
+.cross-category-icon { color: #687da0; font-size: 22px; line-height: 1.2; }
+.cross-category-item-title { color: #444052; font-size: 11px; font-weight: 700; letter-spacing: .09em; }
+.cross-category-item-caption { color: #766d80; font-size: 11px; }
+.cross-category-connector { color: #827694; font-size: 21px; font-weight: 400; }
+.cross-category-note { margin: 17px 0 0; color: #827991; font-size: 10px; line-height: 1.7; }
+@media (max-width: 600px) {
+    .cross-category-block { margin: 42px 0 48px; }
+    .cross-category-inner { padding: 27px 18px 24px; border-radius: 14px; }
+    .cross-category-description { font-size: 12px; }
+    .cross-category-break { display: none; }
+    .cross-category-flow { gap: 8px; }
+    .cross-category-item { padding: 13px 7px 12px; }
+    .cross-category-item-title { font-size: 9px; letter-spacing: .05em; }
+    .cross-category-item-caption { font-size: 10px; }
+}
+
+
+/* MIRAI mockup: tap each displayed medium to open its original PNG */
+.seminar-mockup { position: relative; }
+.seminar-mockup img { transform: none !important; }
+.seminar-hotspot {
+    position: absolute;
+    z-index: 2;
+    display: block;
+    border: 2px solid transparent;
+    border-radius: 5px;
+    background: transparent;
+    transition: border-color .2s ease, background-color .2s ease, box-shadow .2s ease;
+}
+.seminar-hotspot:hover,
+.seminar-hotspot:focus-visible {
+    border-color: rgba(39, 112, 184, .9);
+    background: rgba(255,255,255,.10);
+    box-shadow: 0 0 0 3px rgba(255,255,255,.72), 0 0 0 5px rgba(39,112,184,.35);
+    outline: none;
+}
+/* Coordinates follow the poster, laptop screen and phone shown in the mockup. */
+.seminar-hotspot-poster { left: 4.4%; top: 54.2%; width: 28.5%; height: 30.0%; }
+.seminar-hotspot-banner { left: 38.0%; top: 62.0%; width: 38.0%; height: 18.5%; }
+.seminar-hotspot-instagram { left: 81.5%; top: 63.0%; width: 12.8%; height: 22.0%; }
+
+/* OFFICE WORK：左カードを文章中心にし、右のサンプルカードとトーンを統一 */
+.office-capability-card {
+    display: block;
+    height: 100%;
+    overflow: hidden;
+}
+.office-capability-image {
+    display: none;
+}
+.office-capability-info {
+    padding: 25px;
+}
+.office-capability-info .work-category {
+    margin: 0 0 8px;
+}
+.office-capability-info h3 {
+    margin: 0;
+    color: var(--charcoal);
+    font-size: clamp(18px, 2vw, 23px);
+    font-weight: 600;
+    line-height: 1.5;
+}
+.office-capability-info > p:not(.work-category) {
+    margin: 14px 0 20px;
+    color: var(--gray);
+    font-size: 11px;
+    line-height: 1.9;
+}
+.office-capability-info ul {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: capability;
+}
+.office-capability-info li {
+    display: flex;
+    align-items: center;
+    min-height: 40px;
+    box-sizing: border-box;
+    padding: 9px 12px;
+    border: 1px solid #e8e1d6;
+    background: #faf8f3;
+    color: #5d5a56;
+    font-size: 11px;
+    line-height: 1.6;
+    counter-increment: capability;
+}
+.office-capability-info li::before {
+    content: counter(capability, decimal-leading-zero);
+    position: static;
+    flex: 0 0 25px;
+    margin-right: 8px;
+    color: #b4775a;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: .06em;
+}
+@media (max-width: 900px) {
+    .office-capability-info { padding: 20px; }
+}
+@media (max-width: 768px) {
+    .office-capability-info { padding: 22px 20px; }
+}
+
+
+/* FINAL FIX: Office Work sample preview areas use one consistent height.
+   The left capability card is text-only; keep the three right previews aligned. */
+.office-capability-image {
+    display: none !important;
+}
+.office-sample-grid {
+    align-items: stretch;
+}
+.office-sample-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+.office-sample-card .sheet-window,
+.office-sample-card .survey-window,
+.office-sample-card .report-window {
+    flex: 0 0 178px;
+    width: 100%;
+    height: 178px;
+    min-height: 178px;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+.office-sample-card h4 {
+    margin-top: 13px;
+}
+@media (max-width: 768px) {
+    .office-sample-card .sheet-window,
+    .office-sample-card .survey-window,
+    .office-sample-card .report-window {
+        flex-basis: 178px;
+        height: 178px;
+        min-height: 178px;
+    }
+}
