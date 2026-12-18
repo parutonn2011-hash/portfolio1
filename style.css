@@ -2581,3 +2581,10 @@ textarea {
         min-height: 178px;
     }
 }
+/* My Skills：AI紹介文のPC表示を調整 */
+@media screen and (min-width: 769px) {
+    #skills .service-ai > p:last-child {
+        font-size: 12.9px !important;
+        letter-spacing: -0.02em;
+    }
+}
