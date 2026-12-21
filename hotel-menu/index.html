@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hotel Restaurant｜Menu Design | Kaori Abe</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f3e9;color:#242424;font-family:'Noto Sans JP',sans-serif}
+.top,footer{padding:22px 6%;display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:12px;letter-spacing:.1em}
+.top{border-bottom:1px solid #e2dbcf}.top a,footer a{color:inherit;text-decoration:none}
+.back-link{display:inline-flex;align-items:center;gap:9px;padding:11px 18px;border:1px solid #b9aa94;border-radius:999px;background:#fffdf8;font-size:12px;font-weight:600;letter-spacing:.06em;transition:.2s}
+.back-link:hover{background:#242424;color:#fffdf8;border-color:#242424;transform:translateY(-2px)}
+main{max-width:1080px;margin:auto;padding:48px 6% 76px}.eyebrow{font-size:11px;letter-spacing:.18em;color:#77716f}
+.hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(42px,7vw,72px);font-weight:500;margin:8px 0}.intro{line-height:2;max-width:720px;margin-bottom:34px}
+.gallery-heading{display:flex;justify-content:space-between;align-items:end;gap:16px;margin:30px 0 15px}.gallery-heading h2{font-family:'Cormorant Garamond',serif;font-size:30px;font-weight:500;margin:0}.gallery-heading p{font-size:12px;color:#77716f;margin:0}
+.gallery{display:grid;grid-template-columns: minmax(0, 1fr);gap:22px;align-items:start}.gallery figure{margin:0;min-width:0}.photo-button{display:block;width:100%;padding:12px;border:1px solid #e3dbcf;background:#fffdf8;border-radius:8px;cursor:zoom-in;box-shadow:0 10px 28px #0000000d;transition:.2s}.photo-button:hover{transform:translateY(-3px);box-shadow:0 16px 34px #00000018}.photo-button img{
+width: 100%; height: auto; max-height: 75vh; object-fit: contain; object-position: center;display:block;width:100%;height: auto;object-fit:contain;background:#f3f0e9;border-radius:4px}.gallery figcaption{margin:12px 4px 0;font-size:13px;font-weight:600;letter-spacing:.04em}.gallery figcaption span{display:block;margin-top:4px;font-size:11px;font-weight:400;color:#77716f}
+.view-all{display:flex;justify-content:center;margin:26px 0 0}.view-all button{border:0;border-radius:999px;padding:13px 25px;background:#263b30;color:#fffdf8;font:600 13px 'Noto Sans JP',sans-serif;letter-spacing:.08em;cursor:pointer;transition:.2s}.view-all button:hover{background:#3d5948;transform:translateY(-2px)}
+.meta{margin-top:36px;padding:22px 24px;border:1px solid #ddd4c7;border-radius:8px;background:#fffdf8;line-height:2.1;font-size:13px;color:#625d58}
+footer{border-top:1px solid #ddd;}
+/* lightbox */.lightbox{position:fixed;inset:0;z-index:1000;display:none;align-items:center;justify-content:center;padding:24px;background:rgba(20,20,18,.92)}.lightbox.open{display:flex}.lightbox-inner{width:min(100%,1050px);display:flex;flex-direction:column;align-items:center;gap:14px}.lightbox img{display:block;max-width:100%;max-height:76vh;object-fit:contain;background:#f7f3e9;border-radius:4px}.lightbox-caption{color:#fffdf8;font-size:13px;letter-spacing:.08em}.lightbox-controls{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap}.lightbox-controls button,.lightbox-close{border:1px solid #ffffff80;background:#fffdf8;color:#242424;border-radius:999px;padding:10px 18px;font:600 12px 'Noto Sans JP',sans-serif;cursor:pointer}.lightbox-controls button:hover,.lightbox-close:hover{background:#e8a2c0;border-color:#e8a2c0}.lightbox-close{position:absolute;top:18px;right:20px;padding:10px 16px}.lightbox-controls .counter{color:#fffdf8;font-size:12px;min-width:48px;text-align:center}
+@media(max-width:680px){main{padding-top:34px}.gallery{grid-template-columns: minmax(0, 1fr);gap:25px}.photo-button img{
+width: 100%; height: auto; max-height: 75vh; object-fit: contain; object-position: center;height: auto;max-height:70vh}.gallery-heading{align-items:start;flex-direction:column}.top,footer{padding:16px 5%;font-size:10px}.lightbox{padding:16px}.lightbox img{max-height:68vh}}
+</style>
+</head>
+<body>
+<header class="top"><a class="back-link" href="../index.html#works">←　作品一覧へ戻る</a><span>GRAPHIC DESIGN / MENU DESIGN</span></header>
+<main>
+<section class="hero"><p class="eyebrow">MENU DESIGN / PERSONAL PROJECT</p><h1>Hotel Restaurant</h1><p class="intro">黒とゴールドを基調に、ホテルレストランにふさわしい落ち着きと高級感を意識したメニュー表を制作しました。料理写真と余白のバランスを整え、上質で読みやすいデザインに仕上げています。</p></section>
+<div class="gallery-heading"><h2>Menu Gallery</h2><p>写真をクリックすると拡大して、2枚を続けてご覧いただけます。</p></div>
+<section class="gallery" aria-label="ホテルレストランのメニュー画像">
+<figure><button class="photo-button" type="button" data-image="0" aria-label="完成したメニュー表を拡大"><img src="../img/works-hotel-menu-flat.jpg" alt="黒とゴールドを基調にしたホテルレストランのメニュー表・完成デザイン"></button><figcaption>01　MENU DESIGN<span>完成したメニュー表</span></figcaption></figure>
+<figure><button class="photo-button" type="button" data-image="1" aria-label="テーブル上のメニューのモックアップを拡大"><img src="../img/works-hotel-menu-table.jpg" alt="ホテルレストランのメニュー表をテーブルに置いたモックアップ"></button><figcaption>02　TABLE MOCKUP<span>テーブル上での使用イメージ</span></figcaption></figure>
+</section>
+<div class="view-all"><button type="button" id="openGallery">2枚の写真を続けて見る　→</button></div>
+<div class="meta">制作内容：レストランメニュー表デザイン<br>制作期間：1日<br>使用ツール：生成AI・デザインツール<br>※自主制作のサンプルです。</div>
+</main>
+<footer><a class="back-link" href="../index.html#works">←　WORKS に戻る</a><span>© Kaori Abe Portfolio</span></footer>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="メニュー画像ギャラリー"><button class="lightbox-close" id="closeGallery" type="button">閉じる ×</button><div class="lightbox-inner"><img id="lightboxImage" src="../img/works-hotel-menu-flat.jpg" alt=""><div class="lightbox-caption" id="lightboxCaption">01　MENU DESIGN</div><div class="lightbox-controls"><button id="prevImage" type="button">← 前の写真</button><span class="counter" id="imageCounter">1 / 2</span><button id="nextImage" type="button">次の写真 →</button></div></div></div>
+<script>
+(()=>{const items=[{src:'../img/works-hotel-menu-flat.jpg',alt:'ホテルレストランの完成メニュー表',caption:'01　MENU DESIGN'},{src:'../img/works-hotel-menu-table.jpg',alt:'ホテルレストランのテーブル上のモックアップ',caption:'02　TABLE MOCKUP'}];let current=0;const box=document.getElementById('lightbox'),img=document.getElementById('lightboxImage'),cap=document.getElementById('lightboxCaption'),counter=document.getElementById('imageCounter');function show(i){current=(i+items.length)%items.length;img.src=items[current].src;img.alt=items[current].alt;cap.textContent=items[current].caption;counter.textContent=(current+1)+' / '+items.length;}function open(i){show(i);box.classList.add('open');document.body.style.overflow='hidden';}function close(){box.classList.remove('open');document.body.style.overflow='';}document.querySelectorAll('[data-image]').forEach(b=>b.addEventListener('click',()=>open(Number(b.dataset.image))));document.getElementById('openGallery').addEventListener('click',()=>open(0));document.getElementById('closeGallery').addEventListener('click',close);document.getElementById('prevImage').addEventListener('click',()=>show(current-1));document.getElementById('nextImage').addEventListener('click',()=>show(current+1));box.addEventListener('click',e=>{if(e.target===box)close();});document.addEventListener('keydown',e=>{if(!box.classList.contains('open'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight')show(current+1);if(e.key==='ArrowLeft')show(current-1);});})();
+</script>
+</body></html>

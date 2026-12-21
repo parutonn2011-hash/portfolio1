@@ -2652,3 +2652,722 @@ textarea {
 @media (max-width: 600px) {
     .cafe-project-button { margin-top: 16px; gap: 9px; padding: 9px 10px 9px 13px; }
 }
+
+/* Paired menu design card */
+.menu-pair { display:grid; grid-template-columns:1fr 1fr; gap:12px; padding:14px; background:#f1ede4; }
+.menu-pair a { display:block; min-width:0; text-decoration:none; color:inherit; }
+.menu-pair img { display:block; width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:4px; box-shadow:0 5px 16px rgba(0,0,0,.13); }
+.menu-pair span { display:block; margin-top:9px; font-size:.78rem; letter-spacing:.08em; font-weight:600; }
+.menu-pair small { display:block; margin-top:3px; font-size:.7rem; color:#77716f; }
+@media(max-width:640px){ .menu-pair{gap:8px;padding:10px;} }
+
+
+/* 2026-12-19 layout refinement: MENU rows + MIRAI horizontal card */
+/* Christmas SALE and MENU DESIGN sit side by side; MIRAI spans the full row. */
+.graphic-grid > .menu-design-card { grid-column: auto; }
+.graphic-grid > .seminar-project-card { grid-column: 1 / -1; }
+.menu-pair { display:flex; flex-direction:column; gap:16px; padding:18px; background:#f1ede4; }
+.menu-row { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:16px; align-items:stretch; padding-bottom:16px; border-bottom:1px solid rgba(36,36,36,.14); }
+.menu-row:last-child { padding-bottom:0; border-bottom:0; }
+.menu-row a { display:flex; flex-direction:column; min-width:0; color:inherit; text-decoration:none; }
+.menu-row img { display:block; width:100%; height:auto; aspect-ratio:4 / 5; min-height:0; max-height:none; object-fit:contain; background:#fffdf8; border-radius:4px; box-shadow:0 5px 16px rgba(0,0,0,.12); }
+.menu-row .menu-scene img { object-fit:contain; }
+.menu-row span,.menu-row small { display:block; margin-top:8px; font-size:.75rem; letter-spacing:.06em; font-weight:600; }
+.menu-row small { color:#77716f; font-weight:400; }
+.seminar-project-card { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); align-items:stretch; }
+.seminar-project-card > .seminar-mockup { min-width:0; display:flex; align-items:center; background:#f1eee7; }
+.seminar-project-card > .seminar-mockup img { width:100%; height:auto; object-fit:contain; }
+.seminar-project-card > .seminar-project-info { min-width:0; }
+@media(max-width:700px) {
+  .menu-pair { padding:12px; gap:12px; }
+  .menu-row { gap:9px; padding-bottom:12px; }
+  .menu-row img { height:auto; aspect-ratio:4 / 5; }
+  .menu-row span,.menu-row small { font-size:.65rem; }
+  .seminar-project-card { grid-template-columns:1fr; }
+}
+
+/* Menu detail buttons */
+.menu-view-button{display:flex;align-items:center;justify-content:space-between;gap:12px;width:fit-content;min-width:220px;margin:0 0 4px auto;padding:10px 16px;border:1px solid #b9aa94;border-radius:999px;background:#fffdf8;color:#242424;text-decoration:none;font-size:.76rem;font-weight:600;letter-spacing:.04em;transition:.2s}
+.menu-view-button span{font-size:1rem;margin:0}
+.menu-view-button:hover{background:#263b30;color:#fffdf8;border-color:#263b30;transform:translateY(-2px)}
+@media(max-width:700px){.menu-view-button{min-width:0;margin:0 auto 4px;font-size:.68rem;padding:9px 13px}}
+
+/* MENU DESIGN card: equal image frames, full artwork visible */
+.menu-row,
+.menu-design-row,
+.menu-pair-row {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important;
+  align-items: stretch;
+}
+.menu-row a, .menu-design-row a, .menu-pair-row a {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.menu-row img, .menu-design-row img, .menu-pair-row img {
+  display: block;
+  width: 100%;
+  height: clamp(250px, 29vw, 360px) !important;
+  object-fit: contain !important;
+  object-position: center;
+  background: #fffdf8;
+}
+
+/* MENU DESIGN: same-size side-by-side previews, with no image cropping */
+.menu-row {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important;
+  align-items: stretch !important;
+  gap: 14px;
+}
+.menu-row > a {
+  display: flex !important;
+  flex-direction: column;
+  min-width: 0;
+}
+.menu-row > a img {
+  display: block;
+  width: 100% !important;
+  height: clamp(220px, 26vw, 330px) !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  background: #fffdf8;
+}
+
+
+/* FINAL MENU CARD FIX: show the complete restaurant mockup without clipping */
+.graphic-grid .menu-design-card .menu-pair {
+    display: flex !important;
+    flex-direction: column;
+    height: auto !important;
+    overflow: visible !important;
+}
+.graphic-grid .menu-design-card .menu-row {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important;
+    align-items: start !important;
+    height: auto !important;
+    overflow: visible !important;
+}
+.graphic-grid .menu-design-card .menu-row > a {
+    display: flex !important;
+    flex-direction: column;
+    min-width: 0;
+    height: auto !important;
+    overflow: visible !important;
+}
+.graphic-grid .menu-design-card .menu-row > a img {
+    display: block !important;
+    width: 100% !important;
+    height: clamp(250px, 27vw, 340px) !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    aspect-ratio: auto !important;
+    object-fit: contain !important;
+    object-position: center center !important;
+    overflow: visible !important;
+    background: #fffdf8;
+    transform: none !important;
+}
+.graphic-grid .menu-design-card .menu-row > a:hover img {
+    transform: none !important;
+}
+
+/* Refined portfolio button */
+.menu-design-card .menu-view-button {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    min-width: 178px;
+    margin: 18px 0 2px;
+    padding: 12px 18px;
+    border: 1px solid rgba(36,36,36,.55);
+    border-radius: 2px;
+    background: transparent;
+    color: #242424;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: .16em;
+    text-decoration: none;
+    transition: color .25s ease, background .25s ease, border-color .25s ease;
+}
+.menu-design-card .menu-view-button::after {
+    content: "↗";
+    font-size: 15px;
+    line-height: 1;
+    transition: transform .25s ease;
+}
+.menu-design-card .menu-view-button:hover {
+    background: #242424;
+    border-color: #242424;
+    color: #fffdf8;
+}
+.menu-design-card .menu-view-button:hover::after {
+    transform: translate(2px,-2px);
+}
+
+/* Keep the paired detail photos side by side */
+
+
+/* MENU DESIGN pair spacing: Cafe Olive may breathe; hotel pair stays joined */
+.graphic-grid .menu-design-card .menu-row:first-child {
+    column-gap: 12px !important;
+}
+.graphic-grid .menu-design-card .menu-row:last-child {
+    column-gap: 0 !important;
+}
+.graphic-grid .menu-design-card .menu-row:last-child > a {
+    margin: 0 !important;
+}
+.graphic-grid .menu-design-card .menu-row:last-child > a img {
+    border-radius: 0 !important;
+    box-shadow: none !important;
+}
+.graphic-grid .menu-design-card .menu-row:last-child > a:first-child img {
+    border-right: 0 !important;
+}
+.graphic-grid .menu-design-card .menu-row:last-child > a:last-child img {
+    border-left: 0 !important;
+}
+
+/* =================================
+   Office Work 専用ページ
+================================= */
+
+/* 06の下に置くリンクボタン */
+.office-capability-info .office-capability-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    margin-top: 18px;
+    padding: 13px 15px;
+    border: 1px solid rgba(36,36,36,.18);
+    background: var(--ivory);
+    color: var(--charcoal);
+    text-decoration: none;
+    font: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    transition: background .25s ease, border-color .25s ease;
+}
+
+.office-capability-info .office-capability-toggle:hover,
+.office-capability-info .office-capability-toggle:focus-visible {
+    background: #f0e8dc;
+    border-color: #c9896b;
+}
+
+.office-capability-info .office-capability-toggle:focus-visible {
+    outline: 2px solid #c9896b;
+    outline-offset: 3px;
+}
+
+.office-capability-info .office-toggle-icon {
+    display: inline-grid;
+    place-items: center;
+    width: 24px;
+    height: 24px;
+    border: 1px solid rgba(36,36,36,.2);
+    border-radius: 50%;
+    font-size: 15px;
+    line-height: 1;
+}
+
+
+/* 専用ページ全体 */
+.office-detail-main {
+    min-height: 70vh;
+    padding: 150px 0 100px;
+    background: var(--ivory);
+}
+
+.office-detail-inner {
+    width: min(1120px, calc(100% - 48px));
+    margin: 0 auto;
+}
+
+.office-detail-top {
+    margin-bottom: 34px;
+}
+
+.office-detail-top .section-label {
+    margin-bottom: 10px;
+}
+
+.office-detail-title {
+    margin: 0;
+    color: var(--charcoal);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(42px, 7vw, 76px);
+    font-weight: 500;
+    line-height: 1.05;
+}
+
+.office-detail-lead {
+    max-width: 720px;
+    margin: 20px 0 0;
+    color: var(--gray);
+    font-size: 14px;
+    line-height: 2;
+}
+
+.office-detail-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 32px;
+    color: var(--charcoal);
+    font-size: 12px;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(36,36,36,.35);
+    padding-bottom: 7px;
+}
+
+
+/* 制作サンプル */
+.office-casework {
+    margin-top: 0;
+    padding-top: 0;
+    border-top: 0;
+}
+
+.office-casework-heading {
+    max-width: 680px;
+    margin-bottom: 28px;
+}
+
+.office-casework-heading h3 {
+    font-size: clamp(1.45rem, 2.5vw, 2rem);
+    margin: 8px 0 12px;
+    color: #242424;
+}
+
+.office-casework-heading > p:last-child {
+    color: #77716f;
+    line-height: 1.9;
+    font-size: .94rem;
+}
+
+.office-casework-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    align-items: stretch;
+}
+
+.office-case-card {
+    background: #fffdf8;
+    border: 1px solid rgba(36,36,36,.12);
+    border-radius: 14px;
+    overflow: hidden;
+    min-width: 0;
+}
+
+.office-case-visual {
+    height: 205px;
+    padding: 20px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+}
+
+.office-case-kicker {
+    font-size: .62rem;
+    letter-spacing: .12em;
+    font-weight: 700;
+    color: #77716f;
+}
+
+.office-case-visual > strong {
+    font-size: 1.12rem;
+    color: #242424;
+}
+
+.office-case-visual > small {
+    font-size: .58rem;
+    letter-spacing: .14em;
+    color: #77716f;
+}
+
+.excel-visual {
+    background: #e9f0e8;
+}
+
+.mini-chart {
+    height: 82px;
+    display: flex;
+    align-items: end;
+    gap: 9px;
+    padding: 8px 12px 0;
+    border-bottom: 1px solid rgba(36,36,36,.2);
+}
+
+.mini-chart i {
+    display: block;
+    flex: 1;
+    background: #65866b;
+    border-radius: 4px 4px 0 0;
+}
+
+.word-visual {
+    background: #f1eaf0;
+}
+
+.mini-document {
+    width: 68%;
+    height: 130px;
+    align-self: center;
+    background: #fffdf8;
+    padding: 13px 16px;
+    box-shadow: 0 5px 18px rgba(36,36,36,.08);
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.mini-document b {
+    font-size: .72rem;
+    color: #4d596d;
+    margin-bottom: 3px;
+}
+
+.mini-document i {
+    height: 3px;
+    background: #d9d8d5;
+    width: 90%;
+}
+
+.mini-document i:nth-of-type(2n) {
+    width: 72%;
+}
+
+.mini-document em {
+    font-style: normal;
+    font-size: .55rem;
+    color: #4d596d;
+    font-weight: 700;
+    margin-top: 2px;
+}
+
+.ppt-visual {
+    background: #f4eadf;
+}
+
+.mini-slide {
+    background: #fffdf8;
+    padding: 14px 16px;
+    width: 80%;
+    align-self: center;
+    box-shadow: 0 5px 18px rgba(36,36,36,.08);
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.mini-slide small {
+    font-size: .52rem;
+    letter-spacing: .12em;
+    color: #a46d50;
+}
+
+.mini-slide b {
+    font-size: .9rem;
+    color: #242424;
+}
+
+.mini-slide span {
+    font-size: .6rem;
+    color: #77716f;
+}
+
+.mini-slide div {
+    display: flex;
+    gap: 6px;
+    margin-top: 5px;
+}
+
+.mini-slide i {
+    height: 18px;
+    flex: 1;
+    background: #e8cbb7;
+    border-radius: 3px;
+}
+
+.mini-slide i:nth-child(2) {
+    background: #d7b09b;
+}
+
+.mini-slide i:nth-child(3) {
+    background: #b97f65;
+}
+
+.office-case-body {
+    padding: 20px 20px 22px;
+}
+
+.office-case-body h4 {
+    font-size: 1.08rem;
+    margin: 4px 0 16px;
+    color: #242424;
+}
+
+.office-case-body dl {
+    display: grid;
+    grid-template-columns: 74px 1fr;
+    gap: 9px 10px;
+    margin: 0;
+    font-size: .78rem;
+    line-height: 1.7;
+}
+
+.office-case-body dt {
+    font-weight: 700;
+    color: #8b6b78;
+}
+
+.office-case-body dd {
+    margin: 0;
+    color: #625d5b;
+}
+
+.office-case-note {
+    margin-top: 18px;
+    color: #88817e;
+    font-size: .72rem;
+    line-height: 1.7;
+}
+
+
+/* スマートフォン対応 */
+@media(max-width: 900px) {
+    .office-casework-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media(max-width: 600px) {
+    .office-detail-main {
+        padding: 120px 0 70px;
+    }
+
+    .office-detail-inner {
+        width: calc(100% - 36px);
+    }
+
+    .office-detail-lead {
+        font-size: 13px;
+    }
+
+    .office-casework-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .office-case-visual {
+        height: 190px;
+    }
+
+    .office-case-body {
+        padding: 18px;
+    }
+}
+.seminar-connection {
+    max-width: 760px;
+    margin: 18px 0 28px;
+    color: #77716f;
+    font-size: 13px;
+    line-height: 2;
+}
+/* 制作サンプルを見る：文字色を修正 */
+.office-capability-toggle,
+.office-capability-toggle span {
+    color: #fffdf8 !important;
+}
+
+.office-capability-toggle:hover,
+.office-capability-toggle:hover span {
+    color: #fffdf8 !important;
+}
+.office-capability-toggle span {
+    color: #fffdf8 !important;
+}
+/* 制作サンプルを見る ボタン色の修正 */
+.office-capability-toggle {
+    background-color: #d92778 !important;
+    color: #fffdf8 !important;
+    border-color: #d92778 !important;
+}
+
+.office-capability-toggle span {
+    color: #fffdf8 !important;
+}
+
+.office-capability-toggle:hover {
+    background-color: #242424 !important;
+    color: #fffdf8 !important;
+    border-color: #242424 !important;
+}
+/* 作品を見る・制作サンプルを見る 共通デザイン */
+
+.office-capability-toggle,
+a.portfolio-action-button {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    min-height: 48px;
+    padding: 13px 26px !important;
+    background: #d92778 !important;
+    color: #fffdf8 !important;
+    border: 1px solid #d92778 !important;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.4;
+    text-decoration: none;
+    transition: all .3s ease;
+}
+
+/* 文字と矢印 */
+.office-capability-toggle span,
+a.portfolio-action-button span {
+    color: #fffdf8 !important;
+}
+
+/* ホバー */
+.office-capability-toggle:hover,
+a.portfolio-action-button:hover {
+    background: #242424 !important;
+    color: #fffdf8 !important;
+    border-color: #242424 !important;
+}
+/* =================================
+   作品を見る・制作サンプルを見る
+   ボタンデザイン統一
+================================= */
+
+.menu-view-button,
+.office-capability-toggle {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    min-width: 190px;
+    min-height: 48px;
+    padding: 12px 24px !important;
+
+    background-color: #d92778 !important;
+    color: #fffdf8 !important;
+    border: 1px solid #d92778 !important;
+    border-radius: 30px;
+
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.4;
+    text-decoration: none;
+
+    transition:
+        background-color .3s ease,
+        color .3s ease,
+        border-color .3s ease;
+}
+
+/* 制作サンプルを見るの文字・矢印 */
+.office-capability-toggle span {
+    color: #fffdf8 !important;
+}
+
+/* ホバー時 */
+.menu-view-button:hover,
+.office-capability-toggle:hover {
+    background-color: #242424 !important;
+    color: #fffdf8 !important;
+    border-color: #242424 !important;
+}
+
+/* ホバー時の文字・矢印 */
+.office-capability-toggle:hover span {
+    color: #fffdf8 !important;
+}
+/* 作品を見る・制作サンプルを見る 共通サイズ */
+.menu-view-button,
+.office-capability-toggle {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+
+    width: 50% !important;
+    min-width: 0 !important;
+    min-height: 46px;
+
+    padding: 10px 16px !important;
+    box-sizing: border-box;
+
+    border-radius: 30px !important;
+
+    background: #d92778 !important;
+    color: #fffdf8 !important;
+    border: 1px solid #d92778 !important;
+
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+
+    transition: background .3s ease, color .3s ease;
+}
+
+/* 文字・矢印 */
+.office-capability-toggle span {
+    color: #fffdf8 !important;
+}
+
+/* ホバー時 */
+.menu-view-button:hover,
+.office-capability-toggle:hover {
+    background: #242424 !important;
+    color: #fffdf8 !important;
+    border-color: #242424 !important;
+}
+
+.office-capability-toggle:hover span {
+    color: #fffdf8 !important;
+}
+/* 作品を見る：サイズは維持して角だけ丸く */
+.menu-view-button {
+    border-radius: 30px !important;
+}
+
+/* 制作サンプルを見る：幅を半分に */
+.office-capability-toggle {
+    display: inline-flex !important;
+    width: 50% !important;
+    min-width: 0 !important;
+    box-sizing: border-box;
+    justify-content: center;
+    border-radius: 30px !important;
+    background: #d92778 !important;
+    color: #fffdf8 !important;
+    border-color: #d92778 !important;
+}
+
+/* ホバー時 */
+.menu-view-button:hover,
+.office-capability-toggle:hover {
+    background: #242424 !important;
+    color: #fffdf8 !important;
+    border-color: #242424 !important;
+}
+
+/* 文字・矢印 */
+.office-capability-toggle span {
+    color: #fffdf8 !important;
+}
+.office-capability-toggle {
+    gap: 12px;
+}
+.menu-view-button.office-capability-toggle {
+    gap: 12px;
+}
