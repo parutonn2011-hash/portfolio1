@@ -1,3 +1,10 @@
+/* =========================================================
+   PORTFOLIO MAIN STYLESHEET
+   整理版：コメント・空行を整理
+   表示への影響を避けるため、CSSルールと指定順は維持しています。
+   後半の調整ルールは、前半の基本スタイルを上書きする目的で配置しています。
+========================================================= */
+
 /* =========================
    1. 全体設定
 ========================= */
@@ -1973,7 +1980,7 @@ textarea {
 }
 
 /* =========================
-   SEMINAR CASE STUDY / ROUGH DRAFT
+   SEMINAR CASE STUDY
 ========================= */
 .seminar-tools-block,
 .office-support-block {
@@ -3062,7 +3069,7 @@ textarea {
     }
 }
 
-/* FINAL ALIGNMENT: graphic work numbers and office-work balance */
+/* 作品番号とOffice Workのバランス調整 */
 .seminar-project-info .work-number {
     align-self: flex-start;
     margin-top: 0;
@@ -3482,7 +3489,7 @@ textarea {
     }
 }
 
-/* FINAL FIX: Office Work sample preview areas use one consistent height.
+/* Office Workサンプル画像エリアの高さを統一
    The left capability card is text-only; keep the three right previews aligned. */
 .office-capability-image {
     display: none !important;
@@ -3827,7 +3834,7 @@ textarea {
     background: #fffdf8;
 }
 
-/* FINAL MENU CARD FIX: show the complete restaurant mockup without clipping */
+/* MENU DESIGNカードのモックアップ表示調整 */
 .graphic-grid .menu-design-card .menu-pair {
     display: flex !important;
     flex-direction: column;
@@ -3865,7 +3872,7 @@ textarea {
     transform: none !important;
 }
 
-/* Refined portfolio button */
+/* ポートフォリオ内ボタンの表示調整 */
 .menu-design-card .menu-view-button {
     display: inline-flex !important;
     align-items: center;
@@ -4478,10 +4485,8 @@ textarea {
     }
 }
 
-
-
 /* =========================================
-   FINAL SUBMISSION ADJUSTMENTS
+   提出用の最終表示調整
    ========================================= */
 
 /* Cafe Olive: equal image height, natural width, visible gap. */
@@ -4648,7 +4653,6 @@ textarea {
     }
 }
 
-
 /* Right-side MENU mockups (Cafe Olive + Hotel Restaurant):
    remove the white image backing and let transparent areas blend into
    the warm menu-card background. Crop only if needed to fill the frame. */
@@ -4658,8 +4662,7 @@ textarea {
     object-position: center center !important;
 }
 
-
-/* Final visual refinement: slightly larger MY SKILLS icons */
+/* MY SKILLSアイコンのサイズ調整 */
 .service-card .service-icon {
     height: 122px;
 }
@@ -4676,8 +4679,6 @@ textarea {
         height: 94px;
     }
 }
-
-
 
 /* MENU DESIGN：左右の画像を同じサイズで連動させる */
 .graphic-grid .menu-design-card .menu-row > a {
@@ -4698,4 +4699,57 @@ textarea {
 .graphic-grid .menu-design-card .menu-row > a small {
     width: 100%;
     text-align: center;
+}
+
+/* 名刺カードの「作品を見る」ボタン：メニュー作品と同じピンク仕様 */
+.business-card-project .menu-view-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    width: fit-content;
+    min-width: 220px;
+    min-height: 46px;
+    margin: 0 0 4px auto;
+    padding: 10px 16px;
+    border: 1px solid #d92778;
+    border-radius: 999px;
+    background: #d92778;
+    color: #fffdf8;
+    text-decoration: none;
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    transition: 0.2s;
+}
+.business-card-project .menu-view-button span {
+    color: #fffdf8;
+    font-size: 1rem;
+    margin: 0;
+}
+.business-card-project .menu-view-button .menu-view-icon {
+    display: inline-grid;
+    flex: 0 0 24px;
+    place-items: center;
+    width: 24px;
+    height: 24px;
+    border: 1px solid rgba(255,255,255,.55);
+    border-radius: 50%;
+    color: #fffdf8;
+    font-size: 15px;
+    line-height: 1;
+}
+.business-card-project .menu-view-button:hover,
+.business-card-project .menu-view-button:focus-visible {
+    background: #242424;
+    border-color: #242424;
+    color: #fffdf8;
+}
+@media (max-width: 700px) {
+    .business-card-project .menu-view-button {
+        min-width: 0;
+        margin: 0 auto 4px;
+        font-size: 0.68rem;
+        padding: 9px 13px;
+    }
 }
