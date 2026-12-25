@@ -4753,3 +4753,34 @@ textarea {
         padding: 9px 13px;
     }
 }
+
+
+/* ポートフォリオ作品：モックアップ画像を枠いっぱいに表示 */
+.works-grid .work-portfolio-card .work-image {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    overflow: hidden;
+}
+
+.works-grid .work-portfolio-card .work-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+
+
+/* WordPress制作予定カード：ポートフォリオのアクセントに合わせたピンク */
+.works-grid > .work-card .coming-card:not(.ideas-card) {
+    background: linear-gradient(135deg, #f2c6d7 0%, #e8a2c0 100%);
+    border-color: #e8a2c0;
+    color: #292727;
+}
+.works-grid > .work-card .coming-card:not(.ideas-card)::before {
+    border-color: rgba(255, 255, 255, 0.72);
+}
+.works-grid > .work-card .coming-card:not(.ideas-card)::after {
+    border-color: rgba(255, 255, 255, 0.58);
+}
