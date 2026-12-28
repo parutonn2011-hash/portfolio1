@@ -1,4 +1,4 @@
-﻿/* =========================
+/* =========================
    1. スマホメニュー
 ========================= */
 const menuButton = document.getElementById("menu-button");
@@ -55,10 +55,6 @@ document.querySelectorAll(".heading-description").forEach((paragraph) => {
     [...paragraph.childNodes].forEach(wrapCharacters);
 });
 
-
-/* =========================
-   3. WORKS 固定表示（スライダーなし）
-========================= */
 
 
 /* =========================
